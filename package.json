@@ -45,7 +45,7 @@
     "tailwind-merge": "^3.3.0",
     "tailwindcss": "^4.1.16",
     "vaul": "^1.1.2",
-    "vite": "^7.1.12",
+    "vite": "^7.3.8",
     "zod": "^4.1.12"
   },
   "devDependencies": {
